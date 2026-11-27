@@ -5,6 +5,22 @@
 # at the top of journal_publications.yml.
 # ---------------------------------------------------------------
 
+- title: Mining Disruptions, Blockchain Security, and the Value of Bitcoin
+  url: https://cepr.org/publications/dp20141
+  with: Soeren Karau
+  details: CEPR Discussion Paper No. 20141, revised November 2026
+  abstract: >-
+    We study how exogenous disruptions to Bitcoin mining affect its market valuation. Using narrative instruments in
+    a structural VAR, we find that negative mining shocks persistently reduce hashrate and Bitcoin valuations,
+    accounting for up to 15 percent of the forecast error variance of Bitcoin prices. While difficulty adjustment
+    quickly restores normal block production, valuation effects are delayed and long-lasting. We interpret these
+    findings through a dynamic model of mining, network security, and Bayesian learning. Mining disruptions reveal
+    information about the resilience of mining activity, affecting investors' expectations about the network's
+    continued ability to sustain security under less favorable future mining conditions. Our results suggest that
+    expectations about the long-run provision of security are an important determinant of Bitcoin valuations.
+  links:
+    - { label: PDF, url: "/files/papers/Karau_Moench(CEPR_DP20141_2_Nov2026).pdf" }
+
 - title: Factor-Augmented VARs with Noisy Factor Proxies
   url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7609461
   with: Soroosh Soofi-Siavash
@@ -91,21 +107,6 @@
     to electricity, much of which has historically been generated using fossil fuels.
   links:
     - { label: PDF, url: "/files/papers/Moench_Soofi-Siavash(CEPR_DP19656_June2025).pdf" }
-
-- title: Mining Shocks, Blockchain Security, and the Value of Bitcoin
-  url: https://cepr.org/publications/dp20141
-  with: Soeren Karau
-  details: CEPR Discussion Paper No. 20141, April 2025
-  abstract: >-
-    We study the implications of Bitcoin's security model for its market valuation. We identify mining shocks by
-    exploiting exogenous variation in mining intensity using a narrative approach in a structural Vector
-    Autoregression. While their impact on transaction speed is short-lived, mining shocks persistently affect trading
-    volumes and market valuations, explaining up to 15 percent of Bitcoin's substantial price variation. Our findings
-    can be rationalized in a theoretical framework where mining shocks affect the likelihood to withstand potential
-    attacks and as such impact investor beliefs about the future state of the network and thus Bitcoin’s usefulness
-    as a means of payment.
-  links:
-    - { label: PDF, url: "/files/papers/Karau_Moench(CEPR_DP20141_Apr2025).pdf" }
 
 - title: How Do We Learn About the Long Run?
   url: https://www.newyorkfed.org/research/staff_reports/sr1150
