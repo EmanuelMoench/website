@@ -7,6 +7,26 @@
 #   image   screenshot in assets/images/media/ (optional)
 # ---------------------------------------------------------------
 
+- outlet: Bloomberg
+  date: 2026-11
+  title: De Cos Awaits Europe’s Call as ECB Nemesis to the Bond Vigilantes
+  url: https://www.bloomberg.com/news/articles/2026-11-21/de-cos-awaits-europe-s-call-as-a-nemesis-to-the-bond-vigilantes
+
+- outlet: tagesschau.de
+  date: 2026-11
+  title: Bundesbank warnt vor erhöhten Risiken für das deutsche Finanzsystem
+  url: https://www.tagesschau.de/wirtschaft/finanzen/risiken-finanzsystem-bundesbank-100.html
+
+- outlet: Börsen-Zeitung
+  date: 2026-11
+  title: Die Macht des guten Arguments
+  url: https://www.boersen-zeitung.de/konjunktur-politik/die-macht-des-guten-arguments
+
+- outlet: Bloomberg
+  date: 2026-10
+  title: Lagarde Exits ECB After Big Wins, Some Errors and a Long Goodbye
+  url: https://www.bloomberg.com/news/articles/2026-10-30/lagarde-exits-ecb-after-big-wins-some-errors-and-a-long-goodbye
+
 - outlet: Marketplace
   date: 2026-10
   title: Treasury interest rates are up because they're looking risky
