@@ -21,6 +21,21 @@
   links:
     - { label: PDF, url: "/files/papers/Karau_Moench(CEPR_DP20141_2_Nov2026).pdf" }
 
+- title: Household Beliefs about Fiscal Dominance
+  url: https://cepr.org/publications/dp19862
+  with: Philippe Andrade, Erwan Gautier, Eric Mengus, and Tobias Schmidt
+  details: CEPR Discussion Paper No. 19862, revised November 2026
+  abstract: >-
+    We design a survey experiment to investigate whether households associate high public debt with inflation.
+    Consistent with a fiscal dominance logic, we find that individuals who believe that fiscal resources are
+    stretched associate higher debt-to-GDP ratios with higher inflation, while those perceiving more fiscal space do
+    not. However, individuals do not see debt leading to inflation because the central bank keeps rates low to help
+    fiscal authorities. Rather, this reflects pessimism about fiscal sustainability that is unrelated to the economic
+    outlook or institutional trust. For the central bank, increased inflation expectations due to perceived fiscal
+    risks imply an inflation-output tradeoff.
+  links:
+    - { label: PDF, url: "/files/papers/Andrade_Gauthier_Mengus_Moench_Schmidt(CEPR_DP19862_4_Nov2026).pdf" }
+
 - title: Factor-Augmented VARs with Noisy Factor Proxies
   url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7609461
   with: Soroosh Soofi-Siavash
@@ -123,24 +138,6 @@
     stationary environment.
   links:
     - { label: PDF, url: "/files/papers/Crump_Eusepi_Moench_Preston(NYFed_SR1150_Apr2025).pdf" }
-
-- title: Household Beliefs about Fiscal Dominance
-  url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5097443
-  with: Philippe Andrade, Erwan Gautier, Eric Mengus, and Tobias Schmidt
-  details: March 2025
-  abstract: >-
-    We study beliefs about fiscal dominance in a survey of German households. We first use a randomized controlled
-    trial to identify how fiscal news impact individual debt-to-GDP and inflation expectations. We document that the
-    link between debt and inflation crucially depends on individuals’ views about the fiscal space. News leading
-    individuals to expect higher debt-to-GDP ratios make them more likely to revise upward their inflation
-    expectations. These average effects are due to individuals who think that fiscal resources are more stretched
-    than others. In contrast, individuals who think there is fiscal space do not associate debt with inflation. We
-    then rationalize these results in a New Keynesian model where agents have heterogeneous beliefs about the fiscal
-    space. We show that the heterogeneity of beliefs implies a policy tradeoff for the central bank. Agents who
-    expect fiscal dominance in the future exert upward pressure on inflation. An active central bank may choose to
-    partially tolerate this higher inflation due to the real costs of completely stabilizing prices.
-  links:
-    - { label: PDF, url: "/files/papers/Andrade_Gauthier_Mengus_Moench_Schmidt(BdF_WP986_Mar2025).pdf" }
 
 - title: The Asymmetric and Persistent Effects of Fed Policy on Global Bond Yields
   url: https://www.bis.org/publ/work1195.htm
