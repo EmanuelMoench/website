@@ -4,6 +4,23 @@
 #   label: teaser     shows the button as "Teaser" instead of "Abstract"
 # ---------------------------------------------------------------
 
+- title: Navigating Monetary Policy in Times of Renewed Supply Shocks and Bond Market Turbulence
+  url: https://www.europarl.europa.eu/RegData/etudes/STUD/2026/784071/ECTI_STU(2026)784071_EN.pdf
+  with: Kerstin Bernoth, Carl-Wolfram Horn, and Utso Pal Mustafi
+  details: Study requested by the European Parliament’s ECON Committee, Monetary Dialogue Papers, November 2026
+  label: teaser
+  abstract: >-
+    This paper reviews the euro-area inflation outlook, assesses the ECB’s monetary policy stance, and discusses its
+    communication. Renewed energy price pressures have pushed inflation well above the 2% target, risks to the
+    outlook are tilted to the upside, and there are early signs that households’ medium-term inflation expectations
+    are becoming more sensitive to recent inflation. The ECB has some room for a further moderate rate increase, but
+    high long-term bond yields, tighter financial conditions, and sovereign bond market fragmentation complicate its
+    choices. Clear communication is essential in this period of heightened uncertainty. This document was provided
+    by the Economic Governance and EMU Scrutiny Unit at the request of the Committee on Economic and Monetary Affairs
+    (ECON) ahead of the Monetary Dialogue with the ECB President on 30 November 2026.
+  links:
+    - { label: PDF, url: "https://www.europarl.europa.eu/RegData/etudes/STUD/2026/784071/ECTI_STU(2026)784071_EN.pdf" }
+
 - title: "Wait and Watch: Steering Monetary Policy Under Balanced Inflation Risks"
   url: https://www.europarl.europa.eu/cmsdata/298533/FSFM_Bonn_Final%20MD%20October.pdf
   with: Benjamin Born, Carl-Wolfram Horn, and Utso Pal Mustafi
