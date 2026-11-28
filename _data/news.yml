@@ -19,6 +19,12 @@
 #   url: https://www.linkedin.com/posts/emanuelmoench_...
 
 - date: 2026-11
+  type: linkedin
+  title: "Centre for Central Banking guest lecture by Bundesbank First Deputy Governor Sabine Mauderer: *Funded Pensions: A Game-Changer for Society*"
+  title_de: "Gastvortrag von Bundesbank-Vizepräsidentin Sabine Mauderer am Centre for Central Banking: *Funded Pensions: A Game-Changer for Society*"
+  url: https://www.linkedin.com/feed/update/urn:li:activity:7531339000100622336/
+
+- date: 2026-11
   type: draft
   title: "Revised draft: *Household Beliefs about Fiscal Dominance* (with Philippe Andrade, Erwan Gautier, Eric Mengus, and Tobias Schmidt)"
   title_de: "Überarbeitete Fassung: *Household Beliefs about Fiscal Dominance* (mit Philippe Andrade, Erwan Gautier, Eric Mengus und Tobias Schmidt)"
