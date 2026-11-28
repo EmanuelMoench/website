@@ -1,0 +1,31 @@
+{%- comment -%} "What's new" box on the home page. Items: _data/news.yml {%- endcomment -%}
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign l = page.lang -%}
+{%- assign count = site.news_count | default: 5 -%}
+{%- if site.data.news and site.data.news.size > 0 %}
+<section class="section news" aria-labelledby="news-title">
+  <div class="container">
+    <h2 class="section-title" id="news-title">{{ t.news_title }}</h2>
+    <ul class="news-list">
+    {%- for n in site.data.news limit: count %}
+      {%- assign parts = n.date | append: '' | split: '-' -%}
+      {%- assign mi = parts[1] | plus: 0 | minus: 1 -%}
+      {%- if n.page %}{% assign href = site.data.pages[n.page][l] | relative_url %}{% assign ext = false %}
+      {%- else %}{% assign href = n.url %}{% assign ext = true %}{% endif -%}
+      {%- if l == 'de' and n.title_de %}{% assign text = n.title_de %}{% else %}{% assign text = n.title %}{% endif %}
+      <li class="news-item news-item--{{ n.type }}">
+        <span class="news-meta">
+          <span class="news-type">{{ t.news_types[n.type] | default: n.type }}</span>
+          <span class="news-date">{{ t.months[mi] }} {{ parts[0] }}</span>
+        </span>
+        <span class="news-text">
+          {%- if href %}<a href="{{ href }}"{% if ext %} target="_blank" rel="noopener"{% endif %}>{{ text | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% if ext %} ↗{% endif %}</a>
+          {%- else %}{{ text | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% endif -%}
+        </span>
+      </li>
+    {%- endfor %}
+    </ul>
+    <p class="news-follow"><a href="{{ site.profiles.linkedin }}" target="_blank" rel="noopener">{{ t.news_follow }} ↗</a></p>
+  </div>
+</section>
+{%- endif %}

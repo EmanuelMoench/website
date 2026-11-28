@@ -25,6 +25,9 @@ contact:
   phone_office_link: "+4969154008214"
   map: "https://www.google.com/maps/search/?api=1&query=Frankfurt+School+of+Finance+%26+Management+Adickesallee+32-34+Frankfurt"
 
+# Number of items in the "What's new" box on the home page (items: _data/news.yml)
+news_count: 5
+
 # Profiles shown as icons in the header
 profiles:
   scholar: "https://scholar.google.com/citations?user=8Cuk5vYAAAAJ&hl=en&oi=ao"

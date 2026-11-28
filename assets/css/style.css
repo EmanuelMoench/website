@@ -237,6 +237,22 @@ p { margin: 0 0 1em; }
 .quick-label { font-family: var(--font-head); font-weight: 700; font-size: 22px; text-transform: uppercase; letter-spacing: .03em; }
 @media (max-width: 760px) { .quick-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 36px; } }
 
+/* ---------- What's new (home page) ---------- */
+.news { padding-bottom: clamp(24px, 4vw, 48px); }
+.news-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.news-item { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 8px 32px; padding: 18px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.news-meta { display: flex; flex-direction: column; gap: 4px; }
+.news-type { align-self: flex-start; font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: var(--blue); border-radius: 999px; padding: 3px 10px; }
+.news-item--draft .news-type { background: var(--cyan-hover); }
+.news-item--linkedin .news-type { background: #0a66c2; }
+.news-item--media .news-type, .news-item--talk .news-type { background: var(--navy); }
+.news-date { font-size: 13px; color: var(--muted); }
+.news-text { font-size: 16px; line-height: 1.55; }
+.news-text a { color: var(--ink); }
+.news-text a:hover { color: var(--blue); }
+.news-follow { margin: 20px 0 0; font-weight: 600; }
+@media (max-width: 760px) { .news-item { grid-template-columns: 1fr; } .news-meta { flex-direction: row; align-items: center; gap: 12px; } }
+
 /* ---------- Research tiles ---------- */
 .research-tiles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .research-tiles a {

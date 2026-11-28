@@ -1,0 +1,43 @@
+# "What's new" box on the home page (English and German pages).
+#
+# Put the newest item at the TOP. The home page shows the first 5 (change "news_count" in _config.yml).
+#
+#   date:      2026-11            year-month (shown as "November 2026"); 2026-11-22 also works
+#   type:      draft | publication | policy | media | linkedin | talk     (sets the small label)
+#   title:     the text in English; *italic* and **bold** work
+#   title_de:  the text in German (optional – the English text is used if you leave it out)
+#   page:      link to one of your own pages, in the visitor's language:
+#              journal | working | otherpubs | media | research | other
+#   url:       OR an external link (e.g. a LinkedIn post or a newspaper article)
+#
+# Example of a LinkedIn post (on LinkedIn: "…" on the post → "Copy link to post"):
+#
+# - date: 2026-12
+#   type: linkedin
+#   title: My thoughts on the ECB's December decision
+#   title_de: Meine Einschätzung zur EZB-Entscheidung im Dezember
+#   url: https://www.linkedin.com/posts/emanuelmoench_...
+
+- date: 2026-11
+  type: draft
+  title: "Revised draft: *Household Beliefs about Fiscal Dominance* (with Philippe Andrade, Erwan Gautier, Eric Mengus, and Tobias Schmidt)"
+  title_de: "Überarbeitete Fassung: *Household Beliefs about Fiscal Dominance* (mit Philippe Andrade, Erwan Gautier, Eric Mengus und Tobias Schmidt)"
+  page: working
+
+- date: 2026-11
+  type: draft
+  title: "Revised draft: *Mining Disruptions, Blockchain Security, and the Value of Bitcoin* (with Sören Karau)"
+  title_de: "Überarbeitete Fassung: *Mining Disruptions, Blockchain Security, and the Value of Bitcoin* (mit Sören Karau)"
+  page: working
+
+- date: 2026-11
+  type: policy
+  title: "Study for the European Parliament ahead of the Monetary Dialogue with the ECB President: *Navigating Monetary Policy in Times of Renewed Supply Shocks and Bond Market Turbulence*"
+  title_de: "Studie für das Europäische Parlament zum Monetären Dialog mit der EZB-Präsidentin: *Navigating Monetary Policy in Times of Renewed Supply Shocks and Bond Market Turbulence*"
+  page: otherpubs
+
+- date: 2026-11
+  type: media
+  title: "Guest column in Börsen-Zeitung on Isabel Schnabel’s time on the ECB Executive Board: *Die Macht des guten Arguments*"
+  title_de: "Gastbeitrag in der Börsen-Zeitung zur Amtszeit von Isabel Schnabel im EZB-Direktorium: *Die Macht des guten Arguments*"
+  url: https://www.boersen-zeitung.de/konjunktur-politik/die-macht-des-guten-arguments
