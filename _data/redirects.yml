@@ -1,0 +1,15 @@
+# Old addresses that should forward to a new address.
+#
+# The "page not found" page (404.md) forwards visitors automatically:
+#   - Old PDF links like /documents/Lucca_Moench(JF2015).pdf go to the file with the same
+#     name anywhere under /files/ (e.g. /files/papers/Lucca_Moench(JF2015).pdf). Nothing to add here.
+#   - Old page links ending in .html or / go to the page without it (e.g. /research.html -> /research).
+#
+# Add an entry below only when an old file or page has a NEW NAME or a different place.
+# "from" is the old address, "to" the new one.
+
+- from: /documents/Moench_Stein(CEPR_DP_16357_Apr2025).pdf
+  to: /files/papers/Moench_Stein(JFQA2025).pdf
+
+- from: /files/papers/
+  to: /research

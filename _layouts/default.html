@@ -57,6 +57,7 @@
   }
   </script>
   {%- endif %}
+  {%- if page.forward_old_links %}{% include forward-old-links.html %}{% endif %}
   {%- if site.analytics.umami_website_id != "" %}
   <script defer src="{{ site.analytics.umami_script }}" data-website-id="{{ site.analytics.umami_website_id }}" data-domains="www.emanuelmoench.com,emanuelmoench.com,test.emanuelmoench.com"></script>
   {%- endif %}

@@ -1,0 +1,60 @@
+{%- comment -%}
+  Used only on the "page not found" page. Forwards visitors who follow an old link
+  (from the previous website, Google, Google Scholar, bookmarks …) to the new address.
+  Rules and exceptions: see _data/redirects.yml.
+{%- endcomment -%}
+<script>
+(function () {
+  var explicit = {
+    {%- for r in site.data.redirects %}
+    {{ r.from | downcase | jsonify }}: {{ r.to | jsonify }}{% unless forloop.last %},{% endunless %}
+    {%- endfor %}
+  };
+  var files = {
+    {%- assign site_files = site.static_files | where_exp: "f", "f.relative_path contains '/files/'" -%}
+    {%- for f in site_files %}
+    {{ f.name | downcase | jsonify }}: {{ f.relative_path | jsonify }}{% unless forloop.last %},{% endunless %}
+    {%- endfor %}
+  };
+  var pages = [
+    {%- for p in site.pages %}{%- unless p.url contains '404' or p.url contains '.xml' or p.url contains '.txt' or p.url contains '.css' %}
+    {{ p.url | replace: '.html', '' | jsonify }},
+    {%- endunless %}{%- endfor %}
+    "/"
+  ];
+
+  var path;
+  try { path = decodeURIComponent(location.pathname); } catch (e) { path = location.pathname; }
+  var key = path.toLowerCase();
+  var target = explicit[key];
+
+  // Old PDFs and other files: same file name somewhere under /files/
+  if (!target && /\.[a-z0-9]{2,4}$/.test(key) && !/\.html?$/.test(key)) {
+    var name = key.split('/').pop();
+    target = files[name];
+  }
+  // Old page addresses: /research.html, /research/ -> /research
+  if (!target) {
+    var page = path.replace(/\.html?$/i, '').replace(/\/+$/, '');
+    if (page !== path.replace(/\/+$/, '') || /\/$/.test(path)) {
+      for (var i = 0; i < pages.length; i++) {
+        if (pages[i].replace(/\/+$/, '').toLowerCase() === page.toLowerCase() && pages[i] !== path) { target = pages[i]; break; }
+      }
+    }
+  }
+  if (!target || target === path) return;
+
+  document.addEventListener('DOMContentLoaded', function () {
+    var note = document.getElementById('forward-note');
+    if (!note) return;
+    note.hidden = false;
+    var link = document.getElementById('forward-link');
+    link.href = target;
+    link.textContent = target;
+  });
+  // Short pause so the visit to the old address is still counted in the statistics.
+  window.addEventListener('load', function () {
+    setTimeout(function () { location.replace(target + location.search + location.hash); }, 400);
+  });
+})();
+</script>
