@@ -19,6 +19,7 @@ Open a file on github.com, click the **pencil icon** (✎), make the change, the
 | Add or change a working paper | `_data/working_papers.yml` |
 | Add a policy brief, column or blog post | `_data/other_publications.yml` |
 | Add a media appearance | `_data/media.yml` |
+| Add a “What’s new” item on the home page (new paper, publication, LinkedIn post …) | `_data/news.yml` (instructions at the top of the file) |
 | Change the advisory roles on “Advisory” | `_data/affiliations.yml` |
 | Change the bio | `index.md` (English) and `german/uber-mich.md` (German) |
 | Change address, e-mail, phone | `_config.yml` |
