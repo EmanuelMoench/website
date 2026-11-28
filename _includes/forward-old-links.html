@@ -11,9 +11,9 @@
     {%- endfor %}
   };
   var files = {
-    {%- assign site_files = site.static_files | where_exp: "f", "f.relative_path contains '/files/'" -%}
+    {%- assign site_files = site.static_files | where_exp: "f", "f.path contains '/files/'" -%}
     {%- for f in site_files %}
-    {{ f.name | downcase | jsonify }}: {{ f.relative_path | jsonify }}{% unless forloop.last %},{% endunless %}
+    {{ f.name | downcase | jsonify }}: {{ f.path | jsonify }}{% unless forloop.last %},{% endunless %}
     {%- endfor %}
   };
   var pages = [
