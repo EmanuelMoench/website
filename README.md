@@ -25,6 +25,7 @@ Open a file on github.com, click the **pencil icon** (✎), make the change, the
 | Replace the CV | upload a new `files/CV_Emanuel_Moench.pdf` |
 | Change the imprint / privacy text | `imprint.md`, `data-protection.md`, `german/impressum.md`, `german/datenschutz.md` |
 | Change menu words or button labels | `_data/i18n.yml` |
+| Forward an old or renamed address (e.g. after renaming a PDF) | `_data/redirects.yml` |
 
 The publication and media lists are shared by the English and German pages, so you only edit them once.
 
