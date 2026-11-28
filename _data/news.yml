@@ -3,7 +3,7 @@
 # Put the newest item at the TOP. The home page shows the first 5 (change "news_count" in _config.yml).
 #
 #   date:      2026-11            year-month (shown as "November 2026"); 2026-11-22 also works
-#   type:      draft | publication | policy | media | linkedin | talk     (sets the small label)
+#   type:      draft (= working paper) | publication | policy | media | linkedin | talk     (sets the small label)
 #   title:     the text in English; *italic* and **bold** work
 #   title_de:  the text in German (optional – the English text is used if you leave it out)
 #   page:      link to one of your own pages, in the visitor's language:
