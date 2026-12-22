@@ -12,6 +12,35 @@
 #   links     extra buttons: PDF, Code, data, ... (optional)
 # ---------------------------------------------------------------
 
+- title: Is There Hope for the Expectations Hypothesis?
+  url: https://www.newyorkfed.org/research/staff_reports/sr1098
+  with: Richard K. Crump and Stefano Eusepi
+  details: conditionally accepted, *Journal of Political Economy*
+  abstract: >-
+    Most macroeconomic models impose a tight link between the term structure of interest rates and expected future
+    short rates via the expectations hypothesis (EH). While systematically rejected in the data, existing tests of
+    the EH typically assume full information rational expectations, stationarity of beliefs, or both. As such, they
+    are ill-equipped to refute the EH when these assumptions fail to hold, leaving the door open for a
+    “resurrection.” We re-evaluate the EH using direct measures of expected short rates from all available U.S.
+    surveys of professional forecasters, combined with a parsimonious model of expectations formation to construct
+    the term structure of expectations. We show that deviations from rationality and time variation in long-run
+    beliefs consistent with the observed survey data, while sizable, do not come close to bridging the gap between
+    the term structure of expectations and the term structure of interest rates. We introduce a novel test of the EH
+    and show that the EH is decisively rejected in the data. Outside of short maturities, expectations display, at
+    best, only a weak co-movement with the forward rates of corresponding maturities both unconditionally and in
+    response to a monetary policy shock.
+  bibtex: |-
+    @article{Crump_Eusepi_Moench_JPE2026,
+      title={Is There Hope for the Expectations Hypothesis?},
+      author={Crump, Richard K. and Eusepi, Stefano and Moench, Emanuel},
+      journal={Journal of Political Economy},
+      year={2026},
+      note={Conditionally accepted}
+    }
+  links:
+    - { label: PDF, url: "/files/papers/Crump_Eusepi_Moench(JPE_Nov2026).pdf" }
+    - { label: Online Appendix, url: "/files/papers/Crump_Eusepi_Moench_Appendix(JPE_Nov2026).pdf" }
+
 - title: Safe Asset Scarcity, Collateral Reuse, and Market Functioning
   url: https://cepr.org/publications/dp16439
   with: Stephan Jank and Michael T. Schneider

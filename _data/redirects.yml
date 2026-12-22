@@ -13,3 +13,21 @@
 
 - from: /files/papers/
   to: /research
+
+- from: /files/papers/Moench_Schaal(CEPR_DP21479).pdf
+  to: /files/papers/Moench_Schaal(CEPR_DP21479_2_Dec2026).pdf
+
+- from: /documents/Moench_Schaal(CEPR_DP21479).pdf
+  to: /files/papers/Moench_Schaal(CEPR_DP21479_2_Dec2026).pdf
+
+- from: /files/papers/Genc_Moench_Pazarbasi(CEPR_DP20812_Dec2025).pdf
+  to: /files/papers/Genc_Moench_Pazarbasi(Dec2026).pdf
+
+- from: /documents/Genc_Moench_Pazarbasi(CEPR_DP20812_Dec2025).pdf
+  to: /files/papers/Genc_Moench_Pazarbasi(Dec2026).pdf
+
+- from: /files/papers/Crump_Eusepi_Moench(NYFed_SR_1098_Feb2026).pdf
+  to: /files/papers/Crump_Eusepi_Moench(JPE_Nov2026).pdf
+
+- from: /documents/Crump_Eusepi_Moench(NYFed_SR_1098_Feb2026).pdf
+  to: /files/papers/Crump_Eusepi_Moench(JPE_Nov2026).pdf

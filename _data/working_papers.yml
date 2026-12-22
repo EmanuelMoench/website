@@ -5,6 +5,34 @@
 # at the top of journal_publications.yml.
 # ---------------------------------------------------------------
 
+- title: Extreme Weather Events, Fiscal Space, and the Term Structure of Sovereign Debt
+  url: https://cepr.org/publications/dp21479
+  with: Robin Schaal
+  details: CEPR Discussion Paper No. 21479, revised December 2026
+  abstract: >-
+    We study the effects of extreme weather events on sovereign yields using state-dependent local projections
+    for 30 economies. Yields decline in fiscally constrained economies and increase in unconstrained ones, a
+    pattern obscured by unconditional estimates. Differences in government spending and inflation responses are
+    consistent with a fiscal transmission channel. Expected short rates account for most of the yield response
+    in advanced economies, while term premiums play a larger role in emerging markets.
+  links:
+    - { label: PDF, url: "/files/papers/Moench_Schaal(CEPR_DP21479_2_Dec2026).pdf" }
+
+- title: Reaching for Beta
+  url: https://cepr.org/publications/dp20812
+  with: Altan Pazarbasi and Egemen Genc
+  details: CEPR Discussion Paper No. 20812, revised December 2026
+  abstract: >-
+    We show that equity mutual fund managers actively tilt towards high-beta stocks when monetary policy
+    tightens, taking more risk, not less. We rationalize this “reaching for beta” (RFB) in an equilibrium model
+    where tightening triggers fund outflows that shift risk toward less risk-tolerant investors, raising risk
+    premia and making beta more rewarding for flow-sensitive managers. Consistent with the model, RFB
+    strengthens with risk premia and flow sensitivity, raises funds’ raw but not risk-adjusted returns, attracts
+    inflows under tighter policy, and temporarily increases stock prices. Unlike reaching for yield in bonds,
+    tighter monetary policy increases risk-taking in equities through a beta channel.
+  links:
+    - { label: PDF, url: "/files/papers/Genc_Moench_Pazarbasi(Dec2026).pdf" }
+
 - title: Mining Disruptions, Blockchain Security, and the Value of Bitcoin
   url: https://cepr.org/publications/dp20141
   with: Soeren Karau
@@ -52,59 +80,6 @@
     a recursive pseudo-out-of-sample bond return forecasting analysis.
   links:
     - { label: PDF, url: "/files/papers/Moench_Soofi-Siavash(FAVAR_Sep2026).pdf" }
-
-- title: Extreme Weather Events, Fiscal Space, and the Term Structure of Sovereign Debt
-  url: https://cepr.org/publications/dp21479
-  with: Robin Schaal
-  details: CEPR Discussion Paper No. 21479, May 2026
-  abstract: >-
-    We study the impact of extreme weather events on global sovereign bond yields. Using state-dependent panel local
-    projections, we show that the sovereign's fiscal position determines the sign of the yield response to natural
-    disaster shocks. Yields decline significantly in fiscally constrained economies and rise in unconstrained ones,
-    a pattern that remains masked in unconditional specifications. The reason is that government expenditure
-    increases in unconstrained economies and remains flat in constrained ones, generating divergent inflationary
-    dynamics that transmit to the yield curve. The state-dependent transmission operates through different channels.
-    In advanced economies, the yield response is driven by the expected path of policy rates, while the term premium
-    plays a larger role in emerging markets. Our findings highlight fiscal space as a key determinant of how climate
-    shocks propagate through sovereign debt markets.
-  links:
-    - { label: PDF, url: "/files/papers/Moench_Schaal(CEPR_DP21479).pdf" }
-
-- title: Is There Hope for the Expectations Hypothesis?
-  url: https://www.newyorkfed.org/research/staff_reports/sr1098
-  with: Richard K. Crump and Stefano Eusepi
-  details: Federal Reserve Bank of New York Staff Reports No. 1098, February 2026
-  abstract: >-
-    Most macroeconomic models impose a tight link between the term structure of interest rates and expected future
-    short rates via the expectations hypothesis (EH). While systematically rejected in the data, existing tests of
-    the EH typically assume full information rational expectations, stationarity of beliefs, or both. As such, they
-    are ill-equipped to refute the EH when these assumptions fail to hold, leaving the door open for a
-    “resurrection.” We re-evaluate the EH using direct measures of expected short rates from all available U.S.
-    surveys of professional forecasters, combined with a parsimonious model of expectations formation to construct
-    the term structure of expectations. We show that deviations from rationality and time variation in long-run
-    beliefs consistent with the observed survey data, while sizable, do not come close to bridging the gap between
-    the term structure of expectations and the term structure of interest rates. We introduce a novel test of the EH
-    and show that the EH is decisively rejected in the data. Outside of short maturities, expectations display, at
-    best, only a weak co-movement with the forward rates of corresponding maturities, both unconditionally and in
-    response to a monetary policy shock.
-  links:
-    - { label: PDF, url: "/files/papers/Crump_Eusepi_Moench(NYFed_SR_1098_Feb2026).pdf" }
-
-- title: Reaching for Beta
-  url: https://cepr.org/publications/dp20812
-  with: Altan Pazarbasi and Egemen Genc
-  details: CEPR Discussion Paper No. 20812, December 2025
-  abstract: >-
-    Using data on equity mutual fund portfolio allocations and transactions, we show that a rise in short-term
-    interest rates via contractionary monetary policy leads fund managers to tilt their portfolios towards stocks
-    with higher market exposure. This Reaching for Beta is persistent and increases the net buying pressure of
-    high-beta stocks. Funds that actively reach for beta experience more inflows when monetary policy is
-    restrictive, while they deliver higher raw returns but no significant alpha after controlling for market and
-    other risk factors. Funds' demand for high beta stocks induces systematic price pressures, which take several
-    months to dissipate. In contrast to reaching for yield, which associates low interest rates with risk-shifting,
-    reaching for beta implies that tighter monetary policy increases risk-taking in the equity market.
-  links:
-    - { label: PDF, url: "/files/papers/Genc_Moench_Pazarbasi(CEPR_DP20812_Dec2025).pdf" }
 
 - title: Energy-Saving Technology Shocks, Emissions, and the Macroeconomy
   url: https://cepr.org/publications/dp19656
