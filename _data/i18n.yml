@@ -35,7 +35,6 @@ en:
   imprint: Imprint
   privacy: Data protection
   news_title: What’s new
-  news_follow: More updates on LinkedIn
   news_all: All news
   news_types: { draft: Working paper, publication: Publication, policy: Policy, media: Media, linkedin: LinkedIn, talk: Talk }
   months: [January, February, March, April, May, June, July, August, September, October, November, December]
@@ -75,7 +74,6 @@ de:
   imprint: Impressum
   privacy: Datenschutz
   news_title: Neuigkeiten
-  news_follow: Weitere Neuigkeiten auf LinkedIn
   news_all: Alle Neuigkeiten
   news_types: { draft: Arbeitspapier, publication: Veröffentlichung, policy: Politikberatung, media: Medien, linkedin: LinkedIn, talk: Vortrag }
   months: [Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember]

@@ -2,13 +2,21 @@
 {%- assign t = site.data.i18n[page.lang] -%}
 {%- assign l = page.lang -%}
 {%- assign count = site.news_count | default: 5 -%}
-{%- if include.all %}{% assign count = site.data.news.size %}{% endif -%}
+{%- assign items = site.data.news -%}
+{%- if include.all -%}
+  {%- comment -%} News page: talks first, working-paper updates (type: draft) last, everything else in between {%- endcomment -%}
+  {%- assign talks = items | where: "type", "talk" -%}
+  {%- assign drafts = items | where: "type", "draft" -%}
+  {%- assign others = items | where_exp: "n", "n.type != 'talk'" | where_exp: "n", "n.type != 'draft'" -%}
+  {%- assign items = talks | concat: others | concat: drafts -%}
+  {%- assign count = items.size -%}
+{%- endif -%}
 {%- if site.data.news and site.data.news.size > 0 %}
 <section class="section news" aria-labelledby="news-title">
   <div class="container">
     <h2 class="section-title" id="news-title">{{ t.news_title }}</h2>
     <ul class="news-list">
-    {%- for n in site.data.news limit: count %}
+    {%- for n in items limit: count %}
       {%- assign parts = n.date | append: '' | split: '-' -%}
       {%- assign mi = parts[1] | plus: 0 | minus: 1 -%}
       {%- if n.page %}{% assign href = site.data.pages[n.page][l] | relative_url %}{% assign ext = false %}
@@ -26,7 +34,9 @@
       </li>
     {%- endfor %}
     </ul>
-    <p class="news-follow">{% unless include.all %}<a href="{{ site.data.pages.news[l] | relative_url }}">{{ t.news_all }}</a> &nbsp;·&nbsp; {% endunless %}<a href="{{ site.profiles.linkedin }}" target="_blank" rel="noopener">{{ t.news_follow }} ↗</a></p>
+    {%- unless include.all %}
+    <p class="news-follow"><a href="{{ site.data.pages.news[l] | relative_url }}">{{ t.news_all }}</a></p>
+    {%- endunless %}
   </div>
 </section>
 {%- endif %}
