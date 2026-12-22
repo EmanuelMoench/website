@@ -221,11 +221,10 @@ p { margin: 0 0 1em; }
 .ring { position: absolute; width: 460px; height: 460px; right: -170px; top: -120px; border-radius: 50%; border: 70px solid rgba(255,255,255,.6); pointer-events: none; }
 
 /* ---------- About ---------- */
-.about-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(32px, 6vw, 90px); align-items: center; }
+.about-text { max-width: 1000px; }
+.about-text .prose { font-size: 19px; }
 .about-text .button { margin-top: 10px; }
-.about-photo { margin: 0; }
-.about-photo img { border-radius: 24px; box-shadow: 0 24px 50px rgba(8, 67, 105, .18); aspect-ratio: 4 / 5; object-fit: cover; object-position: 60% 30%; width: 100%; }
-@media (max-width: 900px) { .about-grid { grid-template-columns: 1fr; } .about-photo { max-width: 460px; } }
+@media (max-width: 760px) { .about-text .prose { font-size: 18px; } }
 
 /* ---------- Quick links ---------- */
 .quick-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }

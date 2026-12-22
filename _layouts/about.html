@@ -7,7 +7,7 @@ layout: default
 {% include hero.html %}
 
 <section class="section section--tint about">
-  <div class="container about-grid">
+  <div class="container">
     <div class="about-text">
       <h2 class="section-title">{{ page.title }}</h2>
       <div class="prose">
@@ -15,9 +15,6 @@ layout: default
       </div>
       <a class="button" href="{{ site.cv | relative_url }}" download>{{ page.cv_label }}</a>
     </div>
-    <figure class="about-photo">
-      <img src="{{ '/assets/images/portraits/portrait-09-sm.jpg' | relative_url }}" alt="Emanuel Mönch" width="900" height="653" loading="lazy">
-    </figure>
   </div>
   <span class="ring" aria-hidden="true"></span>
 </section>
