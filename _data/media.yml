@@ -7,6 +7,11 @@
 #   image   screenshot in assets/images/media/ (optional)
 # ---------------------------------------------------------------
 
+- outlet: Börsen-Zeitung
+  date: 2026-12
+  title: Brüssel macht Weg für digitalen Euro frei
+  url: https://www.boersen-zeitung.de/konjunktur-politik/bruessel-macht-weg-fuer-digitalen-euro-frei
+
 - outlet: Bloomberg
   date: 2026-11
   title: De Cos Awaits Europe’s Call as ECB Nemesis to the Bond Vigilantes
