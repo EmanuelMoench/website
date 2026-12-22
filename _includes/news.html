@@ -1,7 +1,8 @@
-{%- comment -%} "What's new" box on the home page. Items: _data/news.yml {%- endcomment -%}
+{%- comment -%} "What's new" list. Items: _data/news.yml. Home page: latest items; News page (all=true): every item. {%- endcomment -%}
 {%- assign t = site.data.i18n[page.lang] -%}
 {%- assign l = page.lang -%}
 {%- assign count = site.news_count | default: 5 -%}
+{%- if include.all %}{% assign count = site.data.news.size %}{% endif -%}
 {%- if site.data.news and site.data.news.size > 0 %}
 <section class="section news" aria-labelledby="news-title">
   <div class="container">
@@ -25,7 +26,7 @@
       </li>
     {%- endfor %}
     </ul>
-    <p class="news-follow"><a href="{{ site.profiles.linkedin }}" target="_blank" rel="noopener">{{ t.news_follow }} ↗</a></p>
+    <p class="news-follow">{% unless include.all %}<a href="{{ site.data.pages.news[l] | relative_url }}">{{ t.news_all }}</a> &nbsp;·&nbsp; {% endunless %}<a href="{{ site.profiles.linkedin }}" target="_blank" rel="noopener">{{ t.news_follow }} ↗</a></p>
   </div>
 </section>
 {%- endif %}

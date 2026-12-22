@@ -15,6 +15,7 @@
     <nav id="site-nav" class="site-nav" aria-label="{{ t.menu }}">
       <ul class="nav-list">
         <li><a class="nav-link{% if page.ref == 'about' %} is-active{% endif %}" href="{{ urls.about[l] | relative_url }}">{{ t.nav.about }}</a></li>
+        <li><a class="nav-link{% if page.ref == 'news' %} is-active{% endif %}" href="{{ urls.news[l] | relative_url }}">{{ t.nav.news }}</a></li>
         <li class="has-sub">
           <a class="nav-link{% if research_refs contains page.ref %} is-active{% endif %}" href="{{ urls.research[l] | relative_url }}">{{ t.nav.research }}</a>
           <button class="sub-toggle" type="button" aria-expanded="false" aria-label="{{ t.nav.research }}">

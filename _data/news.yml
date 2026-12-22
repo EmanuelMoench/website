@@ -1,4 +1,4 @@
-# "What's new" box on the home page (English and German pages).
+# News items, shown on the "News" page (all) and in the "What's new" box on the home page (latest ones).
 #
 # Put the newest item at the TOP. The home page shows the first 5 (change "news_count" in _config.yml).
 #

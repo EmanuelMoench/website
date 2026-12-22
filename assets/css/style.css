@@ -134,6 +134,13 @@ p { margin: 0 0 1em; }
 .tool-icon { color: #111; display: flex; transition: color .2s; }
 .tool-icon:hover { color: var(--blue); }
 
+/* Seven menu items: tighter spacing on mid-size screens so the menu stays on one line */
+@media (min-width: 1241px) and (max-width: 1420px) {
+  .site-nav { gap: 14px; }
+  .nav-link { font-size: 16px; padding: 10px 12px; }
+  .header-tools { gap: 10px; }
+}
+
 .menu-toggle {
   display: none;
   margin-left: auto;
